@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "Promodo Timer",
+  "version": "1.0.0",
+
+  "description": "A simple Chrome Exentsion, that prevents you from getting distracted by making only one tab avaliabe for use",
+
+  "action": {
+    "default_title": "Click here to customize the settings",
+    "default_popup": "options.html"
+  },
+
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "scripting",
+    "storage",
+    "sessions",
+    "alarms"
+  ],
+
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+
+  "web_accessible_resources": [
+    {
+      "resources": ["image/*.png"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}
