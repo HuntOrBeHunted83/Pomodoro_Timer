@@ -33,7 +33,7 @@ I wanted to use the Pomodoro method, but I kept getting distracted and starting 
 
 ## Purpose
 
-This extension is made to help users focus better, reduce procrastination, and complete tasks more efficiently.
+This extension is made to help users focus better, reduce procrastination, and complete tasks.
 
 ## Usage
 
