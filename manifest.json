@@ -17,35 +17,7 @@
 
   "permissions": [
     "tabs",
-    "activeTab",
-    "scripting",
     "storage",
-    "sessions",
-    "alarms"
-  ],
-
-  "host_permissions": [
-    "http://*/*",
-    "https://*/*"
-  ],
-
-  "content_scripts": [
-    {
-      "matches": [
-        "http://*/*",
-        "https://*/*"
-      ],
-      "js": [
-        "content.js"
-      ],
-      "run_at": "document_start"
-    }
-  ],
-
-  "web_accessible_resources": [
-    {
-      "resources": ["image/*.png"],
-      "matches": ["<all_urls>"]
-    }
+    "webNavigation"
   ]
 }

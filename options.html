@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Pronodo Timer!</title>
+    <script src="options.js"></script>
+    <style>
+        html {
+            min-height: 5em;
+            min-width: 15em;
+            background: #1E1B4B;
+        }
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        #studyTime {
+            margin-bottom: 1.5em;
+        }
+    </style>
+</head>
+<body>
+    <h1 style="color: white;" > Study Session </h1>
+
+    <h2 style="color: white;" > How long do you want to study for?</h2>
+    <select id="studyTime">
+        <option value="" disabled selected hidden>-- Choose from below --</option>
+        <option value="1800000">30 min</option>
+        <option value="2700000">45 min</option>
+        <option value="3600000">1 hour</option>
+        <option value="5400000">1.5 hours</option>
+        <option value="7200000">2 hours</option>
+    </select>
+
+    <button id="activate"> START </button>
+</body>
+</html>
