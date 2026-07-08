@@ -14,12 +14,16 @@ I made this extension to help me study for my exams by preventing browsing and o
 
 ### User Experience
 
-1. The user opens the extension popup. ![Extension Popup](popupExtensionImage.png)
+1. The user opens the extension popup. 
 2. The user chooses how long to study and clicks the **Start** button.
 3. All Chrome windows and tabs are closed, and a new tab opens with a timer showing how long the user has left to study.
 4. During the study session, the user cannot browse or open new tabs. They can only view the timer to see how much time is left.
 5. If the user opens a new tab or tries to change the URL, the action is blocked.
 6. After the study session ends, the user can access Chrome normally again.
+
+## Popup Screen
+
+![Extension Popup](popupExtensionImage.png)
 
 ## Output Screen
 
@@ -55,5 +59,5 @@ Tab Rot is not published in the Chrome Web Store yet, so you need to load it man
 
 1. Open `chrome://extensions` or `brave://extensions` in Brave.
 2. Enable **Developer mode**.
-3. Click **Load unpacked** and select the `Tab-Vibe` folder.
+3. Click **Load unpacked** and select the `Study-Session` folder.
 4. Any Chromium-based browser, such as Chrome, Brave, or Edge, can load the extension this way.
